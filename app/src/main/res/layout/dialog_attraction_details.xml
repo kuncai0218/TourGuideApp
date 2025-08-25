@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <TextView
+        android:id="@+id/tvAttractionName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Attraction Name"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="@android:color/black"
+        android:minHeight="48dp"
+        android:gravity="center_vertical"
+        android:layout_marginBottom="12dp"/>
+
+    <TextView
+        android:id="@+id/tvAttractionDescription"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Attraction description"
+        android:textSize="16sp"
+        android:textColor="@android:color/black"
+        android:minHeight="48dp"
+        android:gravity="center_vertical"
+        android:layout_marginBottom="12dp"/>
+
+    <TextView
+        android:id="@+id/tvAttractionType"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Type: attraction"
+        android:textSize="14sp"
+        android:textColor="#FF555555"
+        android:minHeight="48dp"
+        android:gravity="center_vertical"
+        android:layout_marginBottom="8dp"/>
+
+    <TextView
+        android:id="@+id/tvAttractionWebsite"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Website: None"
+        android:textSize="14sp"
+        android:textColor="#FF555555"
+        android:minHeight="48dp"
+        android:gravity="center_vertical"
+        android:layout_marginBottom="12dp"/>
+
+    <TextView
+        android:id="@+id/tvAttractionRating"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Rating: No ratings yet"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:textColor="#FFFF8800"
+        android:minHeight="48dp"
+        android:gravity="center_vertical"
+        android:layout_marginBottom="20dp"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center">
+
+        <Button
+            android:id="@+id/btnAddReview"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:layout_weight="1"
+            android:layout_marginEnd="8dp"
+            android:text="Add Review"
+            android:textSize="14sp"
+            android:textColor="@android:color/white"
+            style="@style/Widget.Material3.Button"/>
+
+        <Button
+            android:id="@+id/btnViewReviews"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:layout_weight="1"
+            android:layout_marginStart="8dp"
+            android:text="View Reviews"
+            android:textSize="14sp"
+            android:textColor="@android:color/white"
+            style="@style/Widget.Material3.Button"/>
+
+    </LinearLayout>
+
+</LinearLayout>

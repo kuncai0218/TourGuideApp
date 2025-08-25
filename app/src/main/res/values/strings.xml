@@ -1,0 +1,46 @@
+<resources>
+    <string name="app_name">TourGuide</string>
+
+    <string name="hint_search">Search by name</string>
+    <string name="btn_search">Search</string>
+    <string name="add_review">ADD REVIEW</string>
+    <string name="view_reviews">VIEW REVIEW</string>
+
+
+    <string name="btn_zoom_in">Zoom in</string>
+    <string name="btn_zoom_out">Zoom out</string>
+    <string name="btn_reset_north">Reset north</string>
+    <string name="btn_locate">Locate me</string>
+    <string name="btn_add">Add attraction</string>
+    <string name="btn_top">Top rated</string>
+
+    <string name="callout_add_review">Add review</string>
+    <string name="callout_see_reviews">See reviews</string>
+
+    <string name="dialog_add_title">New attraction</string>
+    <string name="dialog_add_name">Name</string>
+    <string name="dialog_add_type">Tourism type</string>
+    <string name="dialog_add_website">Website (optional)</string>
+    <string name="dialog_add_desc">Description</string>
+    <string name="dialog_save">Save</string>
+    <string name="dialog_cancel">Cancel</string>
+
+
+    <string name="no_website">No website</string>
+    <string name="no_description">No description</string>
+    <string name="rating_no_reviews">No reviews yet</string>
+
+    <!-- 无障碍说明 -->
+    <string name="cd_add_review">Add a review</string>
+    <string name="cd_view_reviews">View reviews</string>
+
+    <string name="dialog_review_title">Add review</string>
+    <string name="dialog_review_hint">Your comment</string>
+    <string name="dialog_submit">Submit</string>
+
+    <string name="toast_tap_to_add">Tap the map to add an attraction…</string>
+    <string name="toast_added_ok">Added!</string>
+    <string name="toast_search_not_found">No result</string>
+    <string name="toast_need_permission">Location permission needed</string>
+    <string name="view_review">view review</string>
+</resources>

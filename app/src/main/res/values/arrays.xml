@@ -1,0 +1,11 @@
+<resources>
+    <string-array name="regions_entries">
+        <item>All</item>
+        <item>North America</item>
+        <item>South America</item>
+        <item>Asia</item>
+        <item>Africa</item>
+        <item>Oceania</item>
+        <item>Central America</item>
+    </string-array>
+</resources>
